@@ -7,6 +7,8 @@ export default function RootLayout(): React.JSX.Element {
       <Stack.Screen name="index" />
       <Stack.Screen name="admin" />
       <Stack.Screen name="add-employee" />
+      <Stack.Screen name="view-employees" />
+      <Stack.Screen name="edit-employee" />
       <Stack.Screen name="empleado" />
     </Stack>
   );

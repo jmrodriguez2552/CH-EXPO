@@ -137,7 +137,7 @@ export default function AdminScreen(): React.JSX.Element {
         <RoundButton
           iconName="people"
           title={`Consultar\nempleados`}
-          onPress={() => console.log("Consultar")}
+          onPress={() => router.push('/view-employees')}
         />
         <RoundButton
           iconName="assignment"
